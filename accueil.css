@@ -1,0 +1,151 @@
+/* Police moderne et épurée */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap');
+
+:root {
+    --bg-main: #f9fafb;        /* Fond très clair */
+    --card-bg: #ffffff;        /* Blanc pur pour les cartes */
+    --text-dark: #1f2937;      /* Gris très foncé pour le texte */
+    --text-light: #6b7280;     /* Gris moyen pour les dates */
+    --accent: #ff1493;         /* Ton DeepPink conservé pour le peps */
+    --btn-primary: #4f46e5;    /* Indigo pour les boutons */
+    --danger: #ef4444;
+    --border: #e5e7eb;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+}
+.logo {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #ff1493;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+    text-decoration: none;
+}
+body {
+    background-color: var(--bg-main);
+    color: var(--text-dark);
+    font-family: 'Outfit', sans-serif;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+h1, h2 {
+    text-align: center;
+    color: var(--text-dark);
+}
+
+h1 { font-weight: 600; margin-bottom: 40px; }
+
+/* --- Articles --- */
+article {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+}
+
+article h2 {
+    text-align: left;
+    margin-top: 0;
+}
+
+article p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #374151;
+}
+
+.date-tag {
+    color: var(--text-light);
+    font-size: 0.85rem;
+    display: block;
+    margin-bottom: 15px;
+}
+
+/* --- Boutons d'action --- */
+.actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+    border-top: 1px solid var(--border);
+    padding-top: 20px;
+}
+
+.actions a {
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: all 0.2s;
+}
+
+.delete-link { color: var(--danger); }
+.delete-link:hover { background: #fee2e2; }
+
+.update-link { color: var(--btn-primary); }
+.update-link:hover { background: #e0e7ff; }
+
+/* --- Formulaire d'ajout --- */
+form {
+    background: var(--card-bg);
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid var(--border);
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: block;
+}
+
+input[type="text"], textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 25px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: #f3f4f6;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+input[type="submit"] {
+  text-decoration: none;
+    list-style: none;
+     color: #eff6ff;
+  background-color: #ff1493;
+  border-color: #ff1493 ;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+
+input[type="submit"]:hover {
+    opacity: 0.9;
+}
+
+.btn{
+    text-decoration: none;
+    list-style: none;
+     color: #eff6ff;
+   background-color: rgba(0, 0, 0, 0.605);
+  border-color: #ff1493 ;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+.btn:hover{
+    background-color: #ff1493;
+
+}

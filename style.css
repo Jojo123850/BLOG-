@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap');
+
+:root {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --accent: #ff1493; /* DeepPink pour le logo */
+    --blue: #3b82f6;
+    --red: #ef4444;
+    --border: #e2e8f0;
+}
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Outfit', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* --- HEADER & LOGO --- */
+ header {
+ display: flex;
+ justify-content: space-evenly;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: var(--accent);
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: -1px;
+    margin-bottom: 60px;
+    margin-top: 40px;
+}
+
+/* --- ARTICLES --- */
+article {
+    background: var(--card);
+    max-width: 700px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    position: relative;
+}
+
+article h2 { margin-top: 0; color: var(--accent); }
+
+.date-tag { color: var(--muted); font-size: 0.85rem; }
+
+/* --- ACTIONS (MODIFIER / SUPPRIMER) --- */
+.actions-container {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    border-top: 1px solid var(--border);
+    padding-top: 15px;
+}
+
+.btn-action {
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: all 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.btn-edit {
+    background: #eff6ff;
+    color: var(--blue);
+}
+
+.btn-edit:hover { background: var(--blue); color: white; }
+
+.btn-delete {
+    background: #fef2f2;
+    color: var(--red);
+}
+
+.btn-delete:hover { background: var(--red); color: white; }
+
+/* --- FORMULAIRE --- */
+.formulaire {
+    background: var(--card);
+    max-width: 400px;
+    margin: 0 auto 50px auto;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+}
+
+input[type="text"], input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 20px 0;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: #f1f5f9;
+    box-sizing: border-box;
+    
+}
+input[type="submit"]{
+    color: #eff6ff;
+    background-color: #ff1493;
+    border-color: #ff1493;
+    padding: 12px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+ .btn-main {
+    background: var(--accent);
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+ }
+
+
+.btn{
+    margin-top: 10px;
+    padding: 12px;
+    border-color: #ff1493;
+    background-color: #ff1493;
+}
