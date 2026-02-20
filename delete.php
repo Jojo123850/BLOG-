@@ -1,20 +1,21 @@
 <?php
+session_start();
 require "connexion.php";
 
+if (!isset($_SESSION["conn"])) {
+    header("Location: index.php");
+    exit();
+}
 
-// Mise à jour de données dans la BDD
-// UPDATE table SET colonne= :variable WHERE id= :variable
+if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
-$requete = "DELETE FROM articles WHERE id = :id";
+    $id = isset($_POST['id']) ? (int) $_POST['id'] : 0;
 
-// Préparation de la requete
-$data= $db->prepare($requete);
+    $requete = "DELETE FROM articles WHERE id = :id";
+    $data = $db->prepare($requete);
+    $data->execute(['id' => $id]);
+}
 
-$id = $_GET['id'];
-
-// Exécution de la requete
-$data->execute([
-  'id'=> $id
-]);
-header('Location: accueil.php');
+header("Location: accueil.php");
+exit();
 ?>
